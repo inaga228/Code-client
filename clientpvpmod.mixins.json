@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.clientpvp.mod.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "MouseHelperMixin",
+    "RotationPacketMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
